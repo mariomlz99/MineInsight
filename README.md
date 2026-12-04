@@ -4,6 +4,7 @@
 ### 📢 News 
 <div style="height:80px; overflow-y:scroll; border:1px solid #ccc; padding:10px; border-radius:5px; background-color: #f9f9f9;">
   <ul>
+    <li>⚠️ <strong>2 Dec 2026:</strong> We are experiencing severe issues with our cloud provider where all the data is hosted, we are working hard to restore all the links. Apologies for the links temporairly down. </li>
     <li>📦 <strong>19 Feb 2026:</strong> Release of MineInsight v2.</li>
     <li>🚀 <strong>31 Jan 2026:</strong> MineInsight has been accepted for presentation at <strong>ICRA 2026</strong> in Vienna!</li>
     <li>🏆 <strong>11 Dec 2025:</strong> Published on IEEE RA-L.</li>

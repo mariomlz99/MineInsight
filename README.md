@@ -1,16 +1,20 @@
 # [IEEE RA-L '25 + ICRA '26] 
 # MineInsight: A Multi-sensor Dataset for Humanitarian Demining Robotics in Off-Road Environments
 
-### 📢 News 
-<div style="height:80px; overflow-y:scroll; border:1px solid #ccc; padding:10px; border-radius:5px; background-color: #f9f9f9;">
-  <ul>
-    <li>⚠️ <strong>2 Dec 2026:</strong> We are experiencing severe issues with our cloud provider where all the data is hosted, we are working hard to restore all the links. Apologies for the links temporairly down. </li>
-    <li>📦 <strong>19 Feb 2026:</strong> Release of MineInsight v2.</li>
-    <li>🚀 <strong>31 Jan 2026:</strong> MineInsight has been accepted for presentation at <strong>ICRA 2026</strong> in Vienna!</li>
-    <li>🏆 <strong>11 Dec 2025:</strong> Published on IEEE RA-L.</li>
-    <li>📦 <strong>5 Jun 2025:</strong> Initial dataset release on GitHub (v1).</li>
-  </ul>
-</div>
+### 📢 News
+
+- 🟡 **21 Dec 2026:** Download links have been temporarily restored pending a full hosting migration. We apologize for the inconvenience.
+- ⚠️ **2 Dec 2026:** Major issues with our cloud provider have disrupted all download links. We are working to restore access.
+
+<details>
+  <summary><strong>Previous news</strong></summary>
+
+- 📦 **19 Feb 2026:** Release of MineInsight v2.
+- 🚀 **31 Jan 2026:** MineInsight has been accepted for presentation at **ICRA 2026** in Vienna!
+- 🏆 **11 Dec 2025:** Published in IEEE RA-L.
+- 📦 **5 Jun 2025:** Initial dataset release on GitHub (v1).
+
+</details>
 
 ---
 <p align="center">
